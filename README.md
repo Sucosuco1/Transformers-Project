@@ -77,7 +77,7 @@ Conjunto de teste (1.500 resenhas):
 
 ## Instruções de execução
 
-1. Abra o notebook `Trabalho_Final_Transformers_Sentimento.ipynb` no [Google Colab]([https://colab.research.google.com](https://colab.research.google.com/drive/1E5Z4FcHujxUe2c680EIxfLYVA6zHUrsO?usp=sharing)) (*Arquivo → Fazer upload de notebook*).
+1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1E5Z4FcHujxUe2c680EIxfLYVA6zHUrsO?usp=sharing
 2. Ative a GPU: *Ambiente de execução → Alterar tipo de ambiente de execução → GPU (T4)*.
 3. Execute tudo: *Ambiente de execução → Executar tudo*. O notebook instala as dependências, baixa o dataset e treina o modelo (cerca de 2 a 3 minutos com GPU).
 4. Na última célula, digite uma resenha em inglês para ver a previsão do DistilBERT e da baseline. Digite `sair` para encerrar.
