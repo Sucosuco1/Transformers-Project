@@ -46,7 +46,7 @@ O download é feito pelo próprio notebook com a biblioteca `kagglehub`, sem nec
 3. **Baseline:** TF-IDF (palavras e bigramas, 50 mil atributos) + Regressão Logística.
 4. **Representação dos dados:** tokenização WordPiece (máximo de 256 tokens), IDs, embeddings de 768 dimensões com embedding posicional e *attention mask*.
 5. **Arquitetura:** DistilBERT (6 camadas de encoder, 12 cabeças de atenção, 67 milhões de parâmetros) com cabeça de classificação (linear + ReLU + linear → 2 saídas).
-6. **Funções:** GELU no encoder, ReLU na cabeça, softmax na saída, entropia cruzada como perda e AdamW como otimizador (taxa de aprendizado 2e-5, weight decay 0,01, warmup de 50 passos).
+6. **Funções:** GELU no encoder, ReLU na cabeça, softmax na saída, entropia cruzada como perda e AdamW como otimizador (taxa de aprendizado 2e-5, weight decay 0,01, warmup de 20 passos).
 7. **Treinamento:** 2 épocas, lote de 16, cerca de 2 minutos em GPU. O melhor checkpoint é escolhido pelo F1 na validação.
 8. **Avaliação** no conjunto de teste e **comparação** com a baseline.
 9. **Análise de acertos, erros e limitações**, e demonstração interativa.
